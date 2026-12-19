@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ستار موبايل — صيانة مجدولة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- خلفية متحركة متعددة الطبقات -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="grid-pattern"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="particles">
+      <span class="p p1"></span>
+      <span class="p p2"></span>
+      <span class="p p3"></span>
+      <span class="p p4"></span>
+      <span class="p p5"></span>
+      <span class="p p6"></span>
+    </div>
+  </div>
+
+  <main class="stage">
+    <section class="card" aria-labelledby="headline">
+      <span class="card-sheen" aria-hidden="true"></span>
+
+      <!-- الشعار مع نظام مداري متحرك -->
+      <div class="emblem-wrap">
+        <span class="orbit orbit-outer" aria-hidden="true">
+          <span class="sat sat-a"></span>
+          <span class="sat sat-b"></span>
+        </span>
+        <span class="orbit orbit-mid" aria-hidden="true"></span>
+        <span class="orbit orbit-inner" aria-hidden="true"></span>
+        <span class="orbit-glow" aria-hidden="true"></span>
+
+        <div class="logo-surface">
+          <img src="logo.jpg" alt="ستار موبايل" class="logo-img" />
+        </div>
+      </div>
+
+      <!-- مؤشر الحالة -->
+      <div class="live-pill">
+        <span class="beacon" aria-hidden="true"></span>
+        <span>تحديث قيد التنفيذ</span>
+      </div>
+
+      <!-- العنوان والوصف المختصر -->
+      <h1 id="headline" class="headline">نُطوّر <span>ستار موبايل</span> الآن</h1>
+      <p class="subline">نُجري تحسينات سريعة على الأداء، وسنعود للعمل خلال لحظات.</p>
+
+      <!-- شريط التحميل المتوهج -->
+      <div class="loader-wrap" role="progressbar" aria-label="جاري تحديث التطبيق">
+        <div class="loader-track">
+          <div class="loader-beam"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>ستار موبايل</span>
+      <span class="dot" aria-hidden="true"></span>
+      <span>© 2026</span>
+    </footer>
+  </main>
+</body>
+</html>
